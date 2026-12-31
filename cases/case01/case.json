@@ -1,0 +1,282 @@
+{
+  "id": "case01",
+  "no": 1,
+  "title": "Chiếc đồng hồ nói dối",
+  "place": "Biệt thự cổ, Đà Lạt",
+  "cover": "C01_S01",
+  "victim": { "name": "Trần Quốc Bảo", "age": 58, "job": "Nhà sưu tập tranh", "img": "C01_P00" },
+  "brief": [
+    "Đêm giông. 21:45, bà Lê Thu Hà mở cửa thư phòng và thấy chồng mình, ông Trần Quốc Bảo, nằm bất động cạnh bàn làm việc. Ông bị đánh vào đầu.",
+    "Trên bàn, chiếc đồng hồ vỡ mặt kính dừng ở 21:05. Dưới sàn có một tượng ngựa đồng, và dấu giày bùn đi từ cửa sổ vào.",
+    "Nhà mất điện từ 20:15 đến 20:50. Trong nhà lúc đó còn bốn người.",
+    "Trợ lý Đăng: “Em phong tỏa hiện trường rồi. Mọi người đang chờ ở phòng khách.”"
+  ],
+  "moth": true,
+  "beats": [
+    {"id": "b1", "after": ["d_phapy"], "say": "Căn phòng này quá đầy đủ. Hung khí, giờ chết, lối vào. Như thể có người đã trả lời sẵn mọi câu hỏi của bạn."},
+    {"id": "b2", "after": ["e_dongho", "e_ngua"], "who": "Đăng", "say": "Đồng hồ chỉ giờ, tượng nằm cạnh người, dấu giày chỉ lối. Vụ này dễ nhỉ? …Sao anh chị lại nhìn em như vậy?"},
+    {"id": "b3", "after": ["k_dotnhap"], "say": "Mưa ngoài kia chưa từng vào được căn phòng này. Kẻ giết người thì chưa từng phải rời khỏi ngôi nhà."},
+    {"id": "b4", "after": ["k_hungkhi"], "who": "Đăng", "say": "Lạ thật. Báo cáo ghi rõ vết hình lục giác mà không ai viết xuống là nó khớp với cái gì."},
+    {"id": "b5", "after": ["k_2035"], "say": "20:35. Cả nhà chìm trong bóng tối, chỉ một căn phòng còn sáng. Rồi nó cũng tắt."},
+    {"id": "b6", "after": ["k_giogia"], "say": "Một chiếc đồng hồ không biết nói dối. Người ta phải dạy nó."},
+    {"id": "b7", "after": ["k_ngoaipham"], "say": "Có người đã ngồi đánh cờ suốt gần một tiếng, và chỉ chờ đúng một thời khắc trôi qua."},
+    {"id": "b8", "after": ["e_tayao"], "say": "Ông ta kéo tay áo xuống. Chậm thôi, như thể chỉ vì lạnh."}
+  ],
+  "start": ["d_phapy"],
+  "scenes": [
+    {
+      "id": "C01_S01",
+      "name": "Thư phòng",
+      "rainLevel": 1,
+      "rain": [0.21, 0.12, 0.105, 0.44],
+      "storm": [0.17, 0.08, 0.16, 0.52],
+      "lamps": [[0.465, 0.5, 0.2]],
+      "shade": [0.79, 0.27, 0.06, 0.46],
+      "spots": [
+        { "rect": [0.447, 0.196, 0.034, 0.045], "misc": "m_ngai" },
+        { "rect": [0.592, 0.645, 0.075, 0.036], "gives": ["e_kinh"] },
+        { "rect": [0.61, 0.588, 0.082, 0.058], "gives": ["e_nen", "d_nen"] },
+        { "rect": [0.462, 0.588, 0.052, 0.062], "gives": ["e_dongho"] },
+        { "rect": [0.518, 0.61, 0.085, 0.046], "gives": ["d_thu"] },
+        { "rect": [0.564, 0.222, 0.124, 0.22], "gives": ["e_tranh"] },
+        { "rect": [0.25, 0.42, 0.112, 0.18], "gives": ["e_mang"] },
+        { "rect": [0.283, 0.83, 0.13, 0.145], "gives": ["e_ngua"] },
+        { "rect": [0.155, 0.85, 0.1, 0.14], "gives": ["e_giay", "d_giay"] },
+        { "rect": [0.2, 0.78, 0.15, 0.09], "gives": ["e_giay", "d_giay"] },
+        { "rect": [0.788, 0.22, 0.07, 0.5], "gives": ["e_ke"] },
+        { "rect": [0.415, 0.855, 0.145, 0.13], "say": "Đăng: “Ông Bảo nằm ở đây, đầu hướng về phía cửa ra vào. Bác sĩ Quân đã đưa ông ấy về phòng pháp y.”" },
+        { "rect": [0.415, 0.45, 0.08, 0.18], "say": "Đèn bàn cắm điện. Có điện lại từ 20:50, nên giờ nó đang sáng." }
+      ]
+    },
+    {
+      "id": "C01_S02",
+      "name": "Phòng khách",
+      "rainLevel": 0.35,
+      "lamps": [[0.185, 0.32, 0.17], [0.822, 0.32, 0.17], [0.5, 0.03, 0.12], [0.61, 0.12, 0.08]],
+      "shade": [0.335, 0.28, 0.075, 0.38],
+      "spots": [
+        { "rect": [0.35, 0.62, 0.32, 0.2], "gives": ["e_tach"] },
+        { "rect": [0.315, 0.25, 0.115, 0.42], "gives": ["e_bep"], "misc": "m_dem" },
+        { "rect": [0.53, 0.2, 0.2, 0.44], "say": "Cầu thang lên tầng trên. Trên đó có một phòng khách nhỏ." }
+      ]
+    }
+  ],
+  "suspects": [
+    {
+      "id": "ha", "name": "Lê Thu Hà", "age": 46, "role": "Vợ nạn nhân", "img": "C01_P01",
+      "lines": [
+        { "id": "ha1", "text": "Lúc mất điện tôi ở dưới bếp với bà Sáu.", "more": "“Tối quá, hai chị em ngồi luôn ở đó. Tôi có gọi tổng đài điện lực hỏi bao giờ có điện. Người ta bắt chờ máy lâu lắm.”", "gives": ["d_dienluc"] },
+        { "id": "ha2", "text": "21:05 tôi ở phòng khách. Tôi với anh Vinh đánh cờ, bà Sáu ngồi xem.", "more": "“Từ lúc có điện lại một chút, 20:52 gì đó, tới 21:40 thì nghỉ. Không ai rời bàn cả.”", "gives": ["t_co"] },
+        { "id": "ha3", "text": "Vợ chồng tôi vẫn bình thường.", "more": "Bà Hà im lặng một lúc. “Tôi đang làm đơn ly hôn. Nhưng tôi cần ông ấy còn sống để ký.”", "gives": ["t_lyhon"] }
+      ]
+    },
+    {
+      "id": "khoi", "name": "Trần Minh Khôi", "age": 29, "role": "Cháu nạn nhân", "img": "C01_P02",
+      "lines": [
+        { "id": "khoi1", "text": "Tôi ngủ trong phòng từ 20:00, mãi tới lúc nghe bác gái hét.", "more": "“Thì ngủ thôi. Mất điện hay có điện tôi đâu biết.”", "breaks": ["t_giuong"], "broken": "Khôi cúi mặt. “Tôi ra ngoài hiên. Tôi nợ người ta, họ gọi video đòi. Tôi không muốn ai trong nhà biết. Gọi xong tôi về phòng, nằm một mình. Các anh cứ xem điện thoại với cái camera ngoài cổng.”", "breakGives": ["d_khoi"] },
+        { "id": "khoi2", "text": "Đôi ủng đó của tôi, nhưng cả tối tôi không xỏ chân vào.", "more": "“Tôi để ở kệ ngoài hành lang như mọi khi. Ai đi qua cũng thấy.”", "gives": ["e_ke"] },
+        { "id": "khoi3", "text": "21:05 tôi ở trong phòng, một mình.", "more": "“Không, không ai làm chứng được. Tôi biết nghe nó tệ thế nào.”", "gives": ["t_khoi2105"] }
+      ]
+    },
+    {
+      "id": "sau", "name": "Bà Sáu", "age": 61, "role": "Giúp việc", "img": "C01_P03",
+      "lines": [
+        { "id": "sau1", "text": "Vừa mất điện, 20:15, tôi thắp nến mang vào thư phòng. Ông còn ngồi ở bàn.", "more": "“Cây nến mới tinh, sáp ong, màu vàng. Ông thích mùi đó. Nhà còn đúng một cây, tôi để dành cho ông. Tôi cắm vào cái chân đồng rồi đốt ngay tại bàn.”", "gives": ["t_nen"] },
+        { "id": "sau2", "text": "Xong tôi xuống bếp với bà Hà, tới khi có điện mới lên.", "more": "“Bà gọi điện cho nhà đèn, tôi ngồi cạnh. Tôi còn nói chen vào hỏi mấy câu.”", "gives": ["d_dienluc"] },
+        { "id": "sau3", "text": "Từ thư phòng về bếp, tôi không thấy gì lạ.", "more": "Bà Sáu ngập ngừng. “Tôi có đi ngang phòng cậu Khôi. Cửa mở, giường trống. Tôi nói ra có làm khó cậu ấy không?”", "gives": ["t_giuong"] },
+        { "id": "sau4", "text": "Tôi làm ở đây mười hai năm, chưa mất của ông bà thứ gì.", "more": "Bà Sáu vặn vạt áo. “Có… một cái bật lửa, một cái thìa. Tôi xin lỗi.”", "misc": "m_thia" }
+      ]
+    },
+    {
+      "id": "vinh", "name": "Phạm Gia Vinh", "age": 52, "role": "Giám định tranh", "img": "C01_P04",
+      "spots": [{ "rect": [0.19, 0.89, 0.16, 0.1], "gives": ["e_tayao"] }, { "rect": [0.66, 0.89, 0.17, 0.1], "say": "Cổ tay áo bên này sạch." }],
+      "lines": [
+        { "id": "vinh1", "text": "Tối nay tôi không hề vào thư phòng.", "more": "“Anh Bảo bảo muốn ngồi một mình. Tôi tôn trọng điều đó.”", "breaks": ["e_tayao"], "broken": "Ông Vinh nhìn xuống cổ tay áo, rồi mỉm cười. “Sáp nến à? Cả nhà mất điện, tối nay ai mà chẳng đụng vào nến.”" },
+        { "id": "vinh2", "text": "Lúc mất điện tôi ở phòng khách tầng trên.", "more": "“Một mình. Tôi ngồi đợi có điện. Không, không ai lên đó cả.”", "gives": ["t_vinh"] },
+        { "id": "vinh3", "text": "20:52 tôi xuống đánh cờ với bà Hà, tới 21:40.", "more": "“21:05 tôi đang ngồi trước mặt hai người. Anh cứ hỏi họ.”", "gives": ["t_co"] },
+        { "id": "vinh4", "text": "Tranh tôi bán cho anh Bảo bức nào cũng là bản gốc.", "more": "“Có giấy tờ cả. Anh Bảo mua của tôi sáu năm nay rồi.”", "gives": ["t_ban"], "breaks": ["e_tranh", "d_thu", "k_tranh"], "broken": "“Tranh cũ thì người ta căng lại khung, chuyện thường.” Lần đầu trong buổi tối, ông ta trả lời chậm hơn câu hỏi." }
+      ]
+    }
+  ],
+  "clues": {
+    "e_dongho": { "sfx": "glass", "img": "C01_E01", "title": "Đồng hồ vỡ", "note": "Đồng hồ để bàn, mặt kính vỡ. Kim dừng ở 21:05." },
+    "e_kinh": { "sfx": "glass", "img": "C01_E02", "title": "Kính và sáp", "note": "Mảnh kính đồng hồ nằm trên mặt lớp sáp đã cứng. Mặt kính sạch, không dính sáp." },
+    "e_nen": { "sfx": "metal", "img": "C01_E03", "title": "Chân nến", "note": "Chân nến đồng nằm đổ trên bàn, đế lục giác. Cây nến màu vàng còn cắm chặt." },
+    "e_tranh": { "sfx": "wood", "img": "C01_E04", "title": "Mặt sau bức tranh", "note": "Vải và khung ngả màu, có những lỗ ghim cũ hoen gỉ. Ghim đang giữ vải thì sáng bóng." },
+    "e_tayao": { "sfx": "cloth", "img": "C01_E05", "title": "Cổ tay áo ông Vinh", "note": "Một vệt sáp vàng đã khô trên cổ tay áo sơ mi." },
+    "e_bep": { "sfx": "drawer", "img": "C01_E06", "title": "Ngăn kéo trong bếp", "note": "Bó nến dự phòng, bao diêm, đèn pin. Tất cả nến đều màu trắng. Bà Sáu: “Nến dự phòng của cả nhà đều cùng một loại này.”" },
+    "e_mang": { "sfx": "window", "img": "C01_E07", "title": "Cửa sổ thư phòng", "note": "Một mạng nhện giăng từ khung cánh sang tường. Các sợi còn nguyên." },
+    "e_giay": { "sfx": "mud", "img": "C01_E08", "title": "Dấu giày bùn", "note": "Bùn đen, lẫn nhiều hạt trắng nhỏ. Dấu đi từ phía cửa sổ vào." },
+    "e_ngua": { "sfx": "heavy", "img": "C01_E09", "title": "Tượng ngựa đồng", "note": "Đế tròn. Tượng sạch bóng, nằm trên sàn phủ một lớp bụi mỏng." },
+    "e_vai": { "sfx": "cloth", "img": "C01_E10", "title": "Áo của nạn nhân", "note": "Vai áo có những giọt sáp vàng bắn thành vệt dài, đã khô." },
+    "e_tach": { "crop": ["C01_S02", 0.32, 0.6, 0.38, 0.3], "sfx": "cup", "title": "Bốn tách trà", "note": "Quanh bàn cờ có bốn tách. Ba tách đã vơi. Tách thứ tư còn đầy, nguội ngắt: bà Sáu rót sẵn chờ Khôi, nhưng cậu ta không ra." },
+    "e_ke": { "crop": ["C01_S01", 0.76, 0.3, 0.2, 0.52], "sfx": "mud", "title": "Kệ giày ngoài hành lang", "note": "Kệ chung cạnh cửa thư phòng. Đôi ủng của Khôi nằm ở đây, đế còn bùn ướt. Ai đi qua cũng lấy được. Cạnh kệ là chậu cây cảnh." },
+    "d_phapy": {
+      "title": "Báo cáo pháp y", "doc": true, "by": "Bác sĩ Tạ Minh Quân",
+      "body": ["Nạn nhân: Trần Quốc Bảo, 58 tuổi.", "Nguyên nhân: một cú đánh mạnh vào đầu bằng vật cứng.", "Vết hằn trên da có cạnh thẳng, ghép lại thành hình lục giác.", "Thời điểm tử vong: từ 20:20 đến 21:20.", "Không có dấu vết chống cự.", "Kèm theo: ảnh áo nạn nhân mặc."],
+      "attach": "e_vai"
+    },
+    "d_nen": {
+      "title": "Báo cáo giám định nến", "doc": true, "by": "Phòng Kỹ thuật hình sự",
+      "body": ["Nến sáp ong loại lùn, thân to. Cây mới dài 7 cm.", "Tốc độ cháy đo được: 3 cm mỗi giờ.", "Phần còn lại trên chân nến: 6 cm.", "Nến ghim chặt trên chân. Khi chân nến đổ, lửa tắt ngay.", "Cây nến chỉ được đốt một lần."]
+    },
+    "d_giay": {
+      "title": "Báo cáo dấu giày", "doc": true, "by": "Phòng Kỹ thuật hình sự",
+      "body": ["Dấu khớp với đôi ủng của Trần Minh Khôi.", "Bùn: đất trồng chậu, màu đen, trộn hạt đá trân châu trắng.", "Mẫu đất vườn quanh nhà để so sánh: đất đỏ bazan, không có hạt trắng."]
+    },
+    "d_thu": {
+      "title": "Thư trên bàn", "doc": true, "by": "Gửi ông Trần Quốc Bảo",
+      "body": ["Thưa ông,", "Theo yêu cầu của ông, tôi sẽ có mặt lúc 8 giờ sáng mai để kiểm định độc lập toàn bộ số tranh ông mua trong sáu năm qua.", "Đúng như ông dặn, tôi chưa báo cho người đã bán tranh.", "Kính thư."]
+    },
+    "d_dienluc": {
+      "title": "Ghi âm tổng đài điện lực", "doc": true, "by": "Trung tâm chăm sóc khách hàng",
+      "body": ["Cuộc gọi từ điện thoại của bà Lê Thu Hà.", "Bắt đầu 20:31, kết thúc 20:38.", "Suốt cuộc gọi nghe được hai giọng nói: bà Hà và một phụ nữ lớn tuổi mà bà gọi là “dì Sáu”."]
+    },
+    "d_khoi": {
+      "title": "Điện thoại Khôi và camera cổng", "doc": true, "by": "Trích xuất dữ liệu",
+      "body": ["Cuộc gọi video: 20:18 đến 20:49.", "Camera cổng chạy pin, không ảnh hưởng khi mất điện. Khung hình thấy Khôi ngồi ngoài hiên liên tục từ 20:18 đến 20:49.", "Sau 20:49 Khôi đi vào nhà, ra khỏi khung hình."]
+    },
+    "t_nen": { "talk": "sau", "title": "Cây nến duy nhất", "note": "Bà Sáu thắp cây nến mới lúc 20:15, ngay tại bàn ông Bảo. Đó là cây nến sáp ong vàng cuối cùng trong nhà." },
+    "t_giuong": { "talk": "sau", "title": "Chiếc giường trống", "note": "Ngay sau 20:15, bà Sáu đi ngang phòng Khôi: cửa mở, giường trống." },
+    "t_co": { "talk": "ha", "title": "Ván cờ", "note": "Từ 20:52 đến 21:40, bà Hà, bà Sáu và ông Vinh ngồi cùng nhau ở phòng khách. Không ai rời bàn." },
+    "t_lyhon": { "talk": "ha", "title": "Đơn ly hôn", "note": "Bà Hà đang chuẩn bị ly hôn và cần chồng ký đơn." },
+    "t_khoi2105": { "talk": "khoi", "title": "Khôi lúc 21:05", "note": "Khôi nói mình ở trong phòng một mình. Không ai làm chứng." },
+    "t_vinh": { "talk": "vinh", "title": "Ông Vinh lúc mất điện", "note": "Ông Vinh nói mình ngồi một mình ở phòng khách tầng trên tới khi có điện." },
+    "t_ban": { "talk": "vinh", "title": "Người bán tranh", "note": "Sáu năm nay ông Vinh là người bán tranh cho ông Bảo." }
+  },
+  "deductions": [
+    {
+      "id": "k_dotnhap", "title": "Không ai vào qua cửa sổ",
+      "pairs": [["e_mang", "e_giay"], ["e_mang", "d_giay"], ["d_giay", "e_ke"], ["e_giay", "e_ke"]],
+      "ask": "Dấu giày bùn này từ đâu mà có?",
+      "options": ["Khôi vòng qua vườn rồi trèo cửa sổ vào.", "Có người trong nhà tạo ra nó.", "Một kẻ lạ lấy trộm ủng rồi đột nhập."],
+      "right": 1,
+      "result": "Mạng nhện còn nguyên, đất lại là đất chậu cây trong nhà. Kẻ đột nhập không tồn tại. Có người muốn ta nghĩ tới Khôi."
+    },
+    {
+      "id": "k_ngua", "title": "Tượng ngựa không phải hung khí", "optional": true,
+      "pairs": [["d_phapy", "e_ngua"]],
+      "ask": "Tượng ngựa có gây ra vết thương không?",
+      "options": ["Có, nó nặng và nằm ngay cạnh thi thể.", "Có, nhưng đã bị lau sạch.", "Không, đế của nó tròn."],
+      "right": 2,
+      "result": "Vết thương hình lục giác, đế tượng tròn. Tượng ngựa chỉ được đặt vào để ta nhìn thấy."
+    },
+    {
+      "id": "k_hungkhi", "title": "Hung khí là chân nến",
+      "pairs": [["d_phapy", "e_nen"]],
+      "ask": "Hai thứ này gặp nhau ở điểm nào?",
+      "options": ["Đế chân nến khớp vết hằn lục giác.", "Chân nến đổ khi nạn nhân ngã vào bàn.", "Nạn nhân cầm chân nến để tự vệ."],
+      "right": 0,
+      "result": "Thứ đang soi sáng căn phòng chính là hung khí."
+    },
+    {
+      "id": "k_dangchay", "title": "Án xảy ra khi nến đang cháy", "after": ["k_hungkhi"],
+      "pairs": [["k_hungkhi", "e_vai"], ["e_nen", "e_vai"]],
+      "ask": "Sáp trên vai áo nói lên điều gì?",
+      "options": ["Nạn nhân tự làm đổ nến từ trước.", "Lúc cú đánh giáng xuống, sáp còn lỏng.", "Hung thủ rót sáp lên áo sau khi giết người."],
+      "right": 1,
+      "result": "Sáp bắn thành vệt nên lúc đó còn lỏng. Nến đang cháy khi nó trở thành hung khí, và tắt ngay khi đổ."
+    },
+    {
+      "id": "k_2035", "title": "Giờ gây án: 20:35", "after": ["k_dangchay"],
+      "pairs": [["d_nen", "t_nen"]],
+      "ask": "Nến tắt lúc mấy giờ?",
+      "options": ["20:25", "20:35", "20:50", "21:05"],
+      "right": 1,
+      "result": "Cây nến thắp lúc 20:15 đã cháy mất 1 cm, tức 20 phút. Ông Bảo bị giết lúc 20:35, giữa lúc cả nhà mất điện."
+    },
+    {
+      "id": "k_dongho", "title": "Đồng hồ bị đập sau vụ án",
+      "pairs": [["e_dongho", "e_kinh"], ["e_kinh", "e_nen"], ["e_kinh", "k_dangchay"], ["e_kinh", "k_2035"]],
+      "ask": "Vì sao kính nằm trên mặt sáp mà vẫn sạch?",
+      "options": ["Kính vỡ trước, sáp chảy tràn lên sau.", "Đồng hồ và nến đổ cùng một lúc.", "Sáp đã cứng rồi kính mới rơi xuống."],
+      "right": 2,
+      "result": "Nến đổ, sáp nguội và cứng lại, sau đó đồng hồ mới vỡ. Hai việc này cách nhau một quãng."
+    },
+    {
+      "id": "k_giogia", "title": "21:05 là giờ giả", "after": ["k_2035", "k_dongho"],
+      "pairs": [["k_2035", "k_dongho"], ["k_2035", "e_dongho"]],
+      "ask": "Ai được lợi từ con số 21:05?",
+      "options": ["Người vắng mặt lúc 21:05.", "Người có nhân chứng lúc 21:05, nhưng không có lúc 20:35.", "Người có nhân chứng ở cả hai thời điểm."],
+      "right": 1,
+      "result": "Kim đồng hồ bị chỉnh rồi mới đập. Kẻ làm việc đó cần ta tin vào 21:05, vì lúc ấy hắn đang ngồi trước mặt người khác."
+    },
+    {
+      "id": "k_tranh", "title": "Động cơ: tranh giả",
+      "pairs": [["e_tranh", "d_thu"], ["d_thu", "t_ban"], ["e_tranh", "t_ban"]],
+      "ask": "Chuyện gì sẽ xảy ra vào sáng mai?",
+      "options": ["Ông Bảo bán bộ sưu tập để chia tài sản.", "Khôi thừa hưởng số tranh.", "Người bán tranh bị phát hiện đã tráo hàng giả."],
+      "right": 2,
+      "result": "Tranh đã bị tháo ra và ghim lại gần đây. Sáng mai một chuyên gia độc lập tới, và người bán sẽ lộ mặt."
+    }
+  ],
+  "timeline": {
+    "after": ["k_2035"],
+    "ask": "Lúc này mỗi người ở đâu? Chỉ xếp theo điều đã được xác minh, không theo lời tự khai.",
+    "slots": ["20:35", "21:05"],
+    "places": ["Bếp", "Hiên nhà", "Phòng khách", "Không ai làm chứng"],
+    "answer": {
+      "ha": ["Bếp", "Phòng khách"],
+      "khoi": ["Hiên nhà", "Không ai làm chứng"],
+      "sau": ["Bếp", "Phòng khách"],
+      "vinh": ["Không ai làm chứng", "Phòng khách"]
+    },
+    "needs": ["d_dienluc", "d_khoi", "t_co", "t_vinh"],
+    "id": "k_ngoaipham", "title": "Khoảng trống lúc 20:35",
+    "result": "21:05 chỉ Khôi không có ai làm chứng. 20:35 thì người đó lại là ông Vinh. Đổi giờ chết là đổi kẻ tình nghi."
+  },
+  "arrest":["C01_K01"],
+"accuse": {
+    "after": ["k_hungkhi"],
+    "fields": [
+      { "id": "gio", "ask": "Vụ án xảy ra lúc nào?", "options": ["20:15", "20:35", "20:50", "21:05", "21:20"], "right": 1 },
+      { "id": "cach", "ask": "Hung khí là gì?", "options": ["Tượng ngựa đồng", "Chiếc đồng hồ", "Chân nến", "Vật mang từ ngoài vào"], "right": 2 },
+      { "id": "manh", "ask": "Hung thủ che giấu bằng cách nào?", "options": ["Trèo cửa sổ rồi khép lại từ ngoài", "Chỉnh kim đồng hồ rồi đập vỡ", "Cố ý làm mất điện", "Đốt nến ở nơi khác rồi mang tới"], "right": 1 },
+      { "id": "dongco", "ask": "Vì sao?", "options": ["Đòi ly hôn không thành", "Nợ nặng lãi", "Bị phát hiện trộm đồ", "Sắp bị lộ việc bán tranh giả"], "right": 3 }
+    ],
+    "killer": "vinh",
+    "proofAsk": "Chọn hai vật chứng: một thứ gắn hung thủ với căn phòng, một thứ chứng minh giờ thật.",
+    "proofs": [["e_tayao"], ["d_nen", "e_kinh", "e_vai", "k_2035", "k_dongho", "k_dangchay", "t_nen", "k_giogia"]]
+  },
+  "counter": {
+    "img": "C01_P04",
+    "text": "Ông Vinh chỉnh lại cổ tay áo. “Vệt sáp này dính lúc tôi thắp một cây nến dự phòng ở phòng khách tầng trên. Các anh định bắt tôi vì một giọt nến sao?”",
+    "ask": "Vật chứng nào dập tắt lời này?",
+    "accept": ["e_bep", "t_nen"],
+    "wrong": "Ông Vinh lắc đầu. “Cái đó thì liên quan gì tới giọt nến của tôi?”",
+    "win": "Nến trong bếp chỉ có màu trắng. Cây nến vàng duy nhất trong nhà cháy trên bàn ông Bảo, từ 20:15 đến 20:35. Ông Vinh không nói thêm câu nào."
+  },
+  "replay": [
+    { "time": "20:15", "img": "C01_E06", "text": "Mất điện. Bếp chỉ còn nến trắng. Bà Sáu mang cây nến vàng cuối cùng vào thư phòng." },
+    { "time": "20:35", "img": "C01_E03", "text": "Ông Vinh từ tầng trên xuống. Ông Bảo nói sáng mai sẽ có người tới kiểm định tranh. Ông Vinh cầm lấy thứ gần tay nhất: chân nến đang cháy." },
+    { "time": "20:35", "img": "C01_E10", "text": "Sáp nóng bắn lên vai áo nạn nhân, và lên cổ tay áo kẻ ra tay. Căn phòng tối sầm." },
+    { "time": "20:40", "img": "C01_E08", "text": "Ông ta lấy đôi ủng của Khôi ở hành lang, ấn vào chậu cây, in dấu từ cửa sổ vào. Rồi đặt tượng ngựa xuống sàn." },
+    { "time": "20:48", "img": "C01_E01", "text": "Sáp đã cứng. Ông ta vặn kim đồng hồ tới 21:05 rồi mới đập. Giám định bổ sung tìm thấy vết xoay mới trên núm chỉnh giờ." },
+    { "time": "20:52", "img": "C01_S02", "text": "Có điện. Ông Vinh ngồi vào bàn cờ và chờ tới 21:05." }
+  ],
+  "outro": ["Phạm Gia Vinh nhận tội lúc gần sáng.", "Bác sĩ Quân đặt trước mặt bạn một cốc nước. “Báo cáo của tôi không nói rõ hung khí nào khớp vết hằn. Tôi sơ suất. May là có cậu.”"],
+  "wrongEnd": ["Hồ sơ bị trả lại lần thứ ba. Cấp trên chốt vụ án theo hướng dễ nhất: dấu giày của Khôi, giờ chết 21:05, một món nợ.", "Trần Minh Khôi bị khởi tố. Ông Vinh gửi vòng hoa tới đám tang.", "Bạn biết còn điều gì đó chưa khớp."],
+  "misc": {
+    "m_ngai": "Trên kệ sách có một con ngài gấp bằng giấy trắng.",
+    "m_dem": "Bà Sáu đếm lại nến hai lần rồi mới đóng ngăn kéo.",
+    "m_thia": "Bà Sáu trả lại một cái thìa. Bà Hà nói cứ giữ lấy."
+  },
+  "hints": [
+    { "until": ["k_dotnhap"], "say": ["Nhìn quanh cửa sổ thư phòng và lối đi ra hành lang.", "Dấu giày bùn và mạng nhện ở cửa sổ.", "Nếu có người trèo qua đây, thứ gì sẽ không còn nguyên?"] },
+    { "until": ["k_hungkhi"], "say": ["Xem lại mặt bàn, và đọc kỹ báo cáo pháp y.", "Báo cáo pháp y và chân nến.", "Vật nào trong phòng có cạnh giống vết hằn?"] },
+    { "until": ["k_dangchay"], "say": ["Báo cáo pháp y có kèm một tấm ảnh.", "Chân nến và áo của nạn nhân.", "Sáp phải ở trạng thái nào mới bắn được thành vệt?"] },
+    { "until": ["k_2035"], "say": ["Hỏi người đã thắp cây nến.", "Lời bà Sáu về cây nến và báo cáo giám định nến.", "Cây nến đã ngắn đi bao nhiêu? Mất bao lâu để ngắn đi chừng ấy?"] },
+    { "until": ["k_dongho"], "say": ["Nhìn vào vũng sáp trên bàn.", "Đồng hồ vỡ, kính và sáp.", "Thứ nào rơi xuống trước?"] },
+    { "until": ["k_giogia"], "say": ["Về bảng suy luận.", "Giờ gây án thật và lúc đồng hồ bị đập.", "Ai cần ta tin vào con số trên mặt đồng hồ?"] },
+    { "until": ["d_khoi"], "say": ["Hỏi bà Sáu về quãng đường từ thư phòng về bếp.", "Lời Khôi về giấc ngủ và chiếc giường trống.", "Khôi giấu chuyện gì, và chuyện đó có phải là giết người không?"] },
+    { "until": ["k_ngoaipham"], "say": ["Mở dòng thời gian.", "Cuộc gọi của bà Hà, camera cổng và ván cờ.", "Ở mỗi thời điểm, ai là người không có ai làm chứng?"] },
+    { "until": ["k_tranh"], "say": ["Xem bức tranh treo lệch và giấy tờ trên bàn.", "Mặt sau bức tranh và lá thư.", "Ai sợ buổi sáng ngày mai?"] },
+    { "until": ["e_tayao"], "say": ["Khi thẩm vấn, đừng chỉ nghe. Hãy nhìn người đối diện.", "Chân dung ông Vinh và lời ông nói chưa từng vào thư phòng.", "Người cầm chân nến đang cháy sẽ mang theo dấu vết gì?"] },
+    { "until": ["e_bep"], "say": ["Từ phòng khách có lối xuống bếp.", "Vệt sáp trên tay áo và nến trong bếp.", "Vệt sáp đó có thể đến từ một cây nến khác không?"] }
+  ],
+  "cleared": {
+    "ha": ["d_dienluc"],
+    "sau": ["d_dienluc"],
+    "khoi": ["d_khoi"]
+  }
+}
