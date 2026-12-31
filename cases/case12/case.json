@@ -1,0 +1,127 @@
+{
+"id":"case12","no":12,"title":"Vụ án số 0","place":"Kho hồ sơ cũ, Hải Phòng","cover":"C12_S01","echo":true,
+"victim":{"name":"Nguyễn Khang","age":22,"job":"Công nhân bốc xếp, đã bị kết án","img":"C12_P00"},
+"brief":["Mười năm trước, đêm bão, thủ kho cảng Lại Đức Thọ bị giết. Nguyễn Khang, công nhân bốc xếp, bị kết án và chết trong tù.","Đó là vụ án đầu đời của bạn. Nhân chứng quan trọng nhất cũng là bạn.","Bạn lần theo Đăng tới đây. Cậu ấy đang ngồi giữa những dãy hộp, trước mặt là hồ sơ của Khang.","Không có hiện trường nào để soi nữa. Chỉ còn sáu mươi tư trang giấy."],
+"beats":[
+{"id":"b0","after":["d_loikhai"],"who":"Đăng","say":"Tôi không trốn. Tôi muốn đọc trước khi có ai kịp dọn. Anh chị… đọc lời khai của mình đi đã."},
+{"id":"b1","after":["k_thieu"],"say":"Không có trang nào bị sửa. Chỉ có một thứ đã được lấy đi."},
+{"id":"b2","after":["k_hang"],"say":"Bà Hằng không dựng nên bản án này. Bà chỉ biết nó sai, rồi cất cái biết ấy vào ngăn kéo."},
+{"id":"b3","after":["k_tay"],"say":"Tờ giấy ấy nằm trong hồ sơ suốt mười năm. Ai cũng đã lật qua nó. Kể cả bạn."}
+],
+"start":["d_banan","d_loikhai"],
+"scenes":[
+{"id":"C12_S01","name":"Kho hồ sơ","rainLevel":0.1,"lamps":[[0.655,0.18,0.12],[0.82,0.62,0.09]],
+"spots":[
+{"rect":[0.125,0.57,0.085,0.18],"gives":["e_hop"]},
+{"rect":[0.213,0.56,0.087,0.18],"after":["k_congthuc"],"misc":"m_hop"},
+{"rect":[0.213,0.56,0.087,0.18],"say":"Một chiếc hộp mới tinh, nằm giữa dãy hộp bụi. Trên nhãn chưa ghi gì."},
+{"rect":[0.67,0.71,0.13,0.09],"gives":["e_mucluc","e_vantay"]},
+{"rect":[0.68,0.2,0.14,0.36],"say":"Cửa sổ song sắt. Bên ngoài lại mưa."},
+{"rect":[0.63,0.82,0.12,0.15],"gives":["d_suckhoe","d_luatsu"]}]},
+{"id":"C12_S02","name":"Cảng, đêm bão mười năm trước","rainLevel":0.9,"storm":true,"lamps":[[0.36,0.4,0.09]],
+"spots":[
+{"rect":[0.43,0.56,0.09,0.17],"gives":["d_bangao"]},
+{"rect":[0.3,0.45,0.11,0.35],"gives":["e_gang"]},
+{"rect":[0.79,0.3,0.13,0.47],"gives":["d_tho"]},
+{"rect":[0.6,0.45,0.17,0.3],"gives":["d_sodo"]},
+{"rect":[0.09,0.66,0.12,0.22],"say":"Bạn đã đứng chỗ này. Từ đây tới cửa kho hơn ba mươi mét, giữa mưa bão, dưới một ngọn đèn."}]},
+{"id":"C12_S03","name":"Phòng chấm công cũ","rainLevel":0.2,"lamps":[[0.5,0.21,0.14]],
+"spots":[
+{"rect":[0.31,0.3,0.11,0.26],"gives":["e_than"]},
+{"rect":[0.13,0.21,0.16,0.37],"say":"Giá cắm thẻ. Ô của Khang vẫn còn tên. Thẻ thì không."},
+{"rect":[0.32,0.69,0.12,0.07],"gives":["d_luong"]},
+{"rect":[0.74,0.63,0.2,0.18],"gives":["e_anh"]},
+{"rect":[0.17,0.64,0.11,0.14],"misc":"m_phone"}]}
+],
+"suspects":[
+{"id":"hang","name":"Lưu Bích Hằng","age":54,"role":"Đội trưởng","img":"C00_P03","lines":[
+{"id":"h1","text":"Vụ đó khép rồi. Đừng đào lên.","more":"Giọng bà qua điện thoại rất nhỏ. “Đào lên thì ai cũng bị vùi.”","breaks":["e_cuong"],"broken":"Im lặng rất lâu. “Hai ngày sau khi tuyên án tôi mới biết. Tôi còn cả đội phải lo. Tôi đã nghĩ mình sẽ sửa sau.”","breakGives":["t_hang"]},
+{"id":"h2","text":"Đêm ấy tôi trực ở phòng chống bão.","more":"“Có ghi âm. Cứ kiểm tra.”","gives":["d_ghiam"]}]},
+{"id":"tru","name":"Kha Văn Trụ","age":56,"role":"Chủ hãng vận tải, phó kho năm xưa","img":"C12_P02","lines":[
+{"id":"t1","text":"Tôi thương cậu Khang lắm, tôi còn lo ma chay.","more":"“Trẻ người non dạ. Mà tòa xử rồi, biết làm sao.”"},
+{"id":"t2","text":"Đêm ấy tôi ở trong kho kiểm hàng, một mình.","more":"“Mười một giờ thì tôi vẫn ở trong đó. Có thấy ai đâu.”","gives":["t_tru"]},
+{"id":"t3","text":"Tôi có quen gì ông Điền đâu.","more":"“Bảo vệ thì cảng nào chẳng có.”","breaks":["t_dien"],"broken":"Trụ xoay chiếc nhẫn trên tay. “Tôi giúp người già. Mỗi năm một ít. Có luật nào cấm?”"}]},
+{"id":"dien","name":"Khúc Văn Điền","age":62,"role":"Bảo vệ cũ","img":"C12_P03","lines":[
+{"id":"d1","text":"Lâu quá tôi quên rồi.","more":"Ông nhìn xuống đôi dép. Tay ông run.","breaks":["d_banan","d_giaoca"],"broken":"“Khang không nói câu ấy.” Ông Điền òa khóc. “Ông Trụ bảo tôi khai thế, không thì mất việc. Năm nào ông ấy cũng gửi tiền. Tôi chưa tiêu đồng nào.”","breakGives":["t_dien"]},
+{"id":"d2","text":"Áo mưa thì ai vớ được cái nào mặc cái ấy.","more":"“Bão tới nơi rồi, ai còn nhìn số.”"}]},
+{"id":"hoa","name":"Mẫn Thị Hòa","age":60,"role":"Thủ thư kho hồ sơ","img":"C12_P04","lines":[
+{"id":"o1","text":"Hồ sơ vào sao ra vậy.","more":"“Tôi chỉ giữ, không đọc.”","breaks":["k_thieu","e_hop","e_mucluc"],"broken":"Bà Hòa mở ngăn kéo, lấy ra một mẩu giấy ghim đã ố. “Người ta mượn mà không trả. Tôi giữ cái cuống mười năm nay, đợi có người hỏi.”","breakGives":["e_cuong"]},
+{"id":"o2","text":"Mỗi năm có người tới thăm chiếc hộp này.","more":"“Không ghi tên. Không mở ra. Chỉ để lại một con ngài gấp bằng giấy.”","gives":["t_hoa"]},
+{"id":"o3","text":"Ăn khoai không? Đêm còn dài.","more":"Bà bẻ đôi củ khoai nướng, đưa Đăng nửa to hơn.","misc":"m_khoai"}]}
+],
+"clues":{
+"e_hop":{"sfx":"wood","img":"C12_E01","title":"Hộp vật chứng","note":"Các túi đánh số từ 1 tới 6, rồi từ 8 tới 11. Giữa hai nhóm có một khoảng trống."},
+"e_mucluc":{"sfx":"paper","img":"C12_E02","title":"Trang mục lục","note":"Ghi mười một vật chứng. Có vết gỉ của kẹp giấy và một khoảng giấy sáng màu hình chữ nhật nhỏ. Không tờ nào còn lại vừa với nó."},
+"e_vantay":{"sfx":"paper","img":"C12_E03","title":"Phiếu lấy dấu tay của Khang","note":"Mười ô. Hàng dưới là tay trái, xếp từ ngón út tới ngón cái. Ô ngón trỏ để trống, gạch chéo."},
+"e_gang":{"sfx":"cloth","img":"C12_E04","title":"Găng tay ở hiện trường","note":"Găng tay trái. Cả năm ngón đều có nếp gập và mòn như nhau."},
+"e_cuong":{"sfx":"paper","img":"C12_E05","title":"Cuống phiếu mượn","note":"Vật chứng số 7. Người mượn: Lưu Bích Hằng. Ngày mượn: hai ngày sau khi tuyên án. Cột ngày trả để trống."},
+"e_than":{"sfx":"paper","img":"C12_E06","title":"Bản giấy than bảng chấm công","note":"Nguyễn Khang, bấm thẻ ở cổng Tây lúc 23:00. Mười hai người khác bấm cùng máy đêm đó đều khớp sổ bảo vệ."},
+"e_anh":{"sfx":"drawer","img":"C12_E07","title":"Tấm ảnh trong đồ của Khang","note":"Hai cậu bé ngồi gấp ngài giấy. Mặt cậu lớn bị nước làm nhòe."},
+"e_dau":{"sfx":"heavy","img":"C12_E08","title":"Con dấu đồng","note":"Con dấu từng đóng lên bản án của Khang. Bạn cầm nó lên, thử đè xuống giấy. Nặng hơn bạn nhớ."},
+"d_banan":{"title":"Bản án","doc":true,"by":"Ba chỗ dựa để kết tội Nguyễn Khang","body":["Một: người thấy bị cáo mặc áo mưa số 12 rời kho lúc 23:00.","Hai: bảo vệ Khúc Văn Điền nghe bị cáo nói sẽ cho ông Thọ biết tay.","Ba: găng tay lao động ở hiện trường, loại công nhân bốc xếp hay dùng.","Kèm theo: con dấu dùng để đóng bản án."],"attach":"e_dau"},
+"d_loikhai":{"title":"Lời khai của bạn","doc":true,"by":"Viết tay, mười năm trước","body":["“Lúc 23:00 tôi thấy một người rời kho.","Người ấy mặc áo mưa số 12. Tôi chỉ thấy từ phía sau.","Áo số 12 là của Khang.","Người tôi thấy là Khang.”"]},
+"d_bangao":{"title":"Bảng treo áo mưa","doc":true,"by":"Quy định của kho","body":["Áo mưa treo chung ở cửa kho, đánh số để đếm.","Mỗi người được phát một số.","Người trực kho giữ chìa khóa dãy móc."]},
+"d_sodo":{"title":"Sơ đồ cảng","doc":true,"by":"Đo lại hôm nay","body":["Từ cửa kho tới cổng Tây: đi nhanh nhất mười bốn phút.","Đêm bão, đường tắt qua bãi container bị khóa."]},
+"d_suckhoe":{"title":"Biên bản khám sức khỏe","doc":true,"by":"Khi tuyển Nguyễn Khang","body":["Thị lực tốt. Tim phổi bình thường.","Cụt ngón trỏ trái từ năm tám tuổi.","Đủ sức khỏe bốc xếp."]},
+"d_luong":{"title":"Sổ lương và sổ trực","doc":true,"by":"Đêm xảy ra vụ án","body":["Còn ở khu kho sau 22:30: Kha Văn Trụ, phó kho. Khúc Văn Điền, bảo vệ. Lại Đức Thọ, thủ kho.","Nguyễn Khang tan ca lúc 22:20, ra về một mình.","Chìa khóa dãy móc áo: Kha Văn Trụ giữ."]},
+"d_tho":{"title":"Sổ riêng của ông Thọ","doc":true,"by":"Tìm trong khe container cũ","body":["Ba container ghi một đằng, trong chứa một nẻo.","Cả ba đều do phó kho ký nhận.","Dòng cuối: “Sáng mai báo công an.”"]},
+"d_giaoca":{"title":"Biên bản giao ca ở chòi bảo vệ","doc":true,"by":"Ba người ký","body":["Từ 22:55 đến 23:10, Khúc Văn Điền giao ca tại chòi.","Hai người nhận ca xác nhận ông không rời chòi."]},
+"d_ghiam":{"title":"Ghi âm phòng chống bão","doc":true,"by":"Đêm xảy ra vụ án","body":["Lưu Bích Hằng trực chỉ huy từ 20:00 đến 02:00.","Giọng bà có mặt liên tục trên băng."]},
+"d_giamdinh":{"title":"Giám định lại chiếc găng","doc":true,"by":"Kỹ thuật hiện nay","body":["Trong lòng găng còn vụn da.","Không phải của Nguyễn Khang.","Khớp với Kha Văn Trụ.","Mặt ngoài găng khớp vết trên hung khí cũ, một chốt khóa container."]},
+"d_luatsu":{"title":"Biên bản giao hồ sơ","doc":true,"by":"Luật sư chỉ định của Khang","body":["Nhận hồ sơ: một ngày trước phiên tòa.","Bị cáo ký vào biên bản lấy lời khai. Phần “đã được đọc lại” để trống."]},
+"t_hang":{"talk":"hang","title":"Bà Hằng thừa nhận","note":"Bà biết bản án sai hai ngày sau khi tuyên. Bà cất vật chứng số 7 đi và không nói với ai."},
+"t_tru":{"talk":"tru","title":"Lời Trụ","note":"Trụ nói lúc 23:00 vẫn ở trong kho và không thấy ai."},
+"t_dien":{"talk":"dien","title":"Ông Điền khai thật","note":"Câu dọa giết là do Trụ dặn khai. Khang chưa từng nói thế."},
+"t_hoa":{"talk":"hoa","title":"Người thăm chiếc hộp","note":"Mỗi năm có một người tới, để lại một con ngài gấp bằng giấy."}
+},
+"deductions":[
+{"id":"k_thieu","title":"Số nhảy cóc","pairs":[["e_hop","e_mucluc"]],"ask":"Mục lục ghi mười một, trong hộp có mười. Thứ gì đã mất?","options":["Tấm ảnh của Khang.","Vật chứng số 7: một tấm thẻ nhỏ.","Chiếc găng còn lại."],"right":1,"result":"Vết gỉ và khoảng giấy sáng màu còn giữ nguyên hình nó: một tấm thẻ bằng nửa bàn tay."},
+{"id":"k_ao","title":"Thấy và nghĩ là thấy","pairs":[["d_loikhai","d_bangao"]],"ask":"Đọc lại lời khai của chính bạn. Câu nào không phải là điều bạn thấy?","options":["“Tôi thấy một người rời kho.”","“Người ấy mặc áo mưa số 12.”","“Người tôi thấy là Khang.”"],"right":2,"result":"Bạn thấy một chiếc áo. Phần còn lại là bạn điền vào. Áo treo chung, đêm bão ai vớ được cái nào thì mặc cái ấy."},
+{"id":"k_hang","title":"Hai ngày sau khi tuyên án","pairs":[["e_cuong","d_banan"],["e_cuong","e_hop"],["e_cuong","e_mucluc"]],"ask":"Bà Hằng lấy vật chứng số 7 để làm gì?","options":["Để dựng tội cho Khang.","Để giấu đi việc bản án đã sai.","Để trả lại cho gia đình."],"right":1,"result":"Nếu muốn dựng tội, bà đã lấy nó trước phiên tòa. Bà biết sau, và chọn im lặng."},
+{"id":"k_the","title":"Thứ số 7","after":["k_thieu"],"pairs":[["e_than","e_mucluc"],["e_than","e_hop"],["e_than","e_cuong"]],"ask":"Tấm thẻ nhỏ ấy là gì?","options":["Thẻ căn cước.","Thẻ chấm công của Khang đêm đó.","Thẻ kho."],"right":1,"result":"Người ta lấy tấm thẻ, nhưng quên mất bản giấy than nằm trong máy."},
+{"id":"k_cong","title":"Mười bốn phút","pairs":[["e_than","d_sodo"],["e_than","d_loikhai"]],"ask":"Lúc 23:00 Khang ở đâu?","options":["Ở kho, mặc áo số 12.","Ở cổng Tây, cách kho mười bốn phút.","Trên đường giữa hai nơi."],"right":1,"result":"Cùng lúc 23:00, một người áo số 12 rời kho, còn Khang bấm thẻ ở cổng Tây. Người bạn thấy không phải Khang. Trừ khi có ai bấm hộ."},
+{"id":"k_tay","title":"Năm ngón tay","pairs":[["e_vantay","e_gang"],["d_suckhoe","e_gang"]],"ask":"Khang có đeo chiếc găng này không?","options":["Có. Đây là găng công nhân.","Không. Người đeo nó có đủ năm ngón."],"right":1,"result":"Không ai bấm hộ được một ngón tay. Khang mất ngón trỏ trái từ năm tám tuổi. Chiếc găng thì mòn đủ cả năm."},
+{"id":"k_ai","title":"Ai còn ở khu kho","after":["k_tay"],"pairs":[["d_luong","e_gang"],["d_luong","d_bangao"]],"ask":"Người đeo găng phải có mặt ở kho và với được dãy áo. Còn lại những ai?","options":["Trụ và Điền.","Hằng và Hòa.","Chỉ có ông Thọ."],"right":0,"gives":["d_giaoca"],"result":"Còn hai người. Một người khai theo lời người kia."},
+{"id":"k_tru","title":"Người lo ma chay","after":["k_ai"],"pairs":[["d_giaoca","d_luong"],["d_giaoca","t_tru"],["d_giaoca","k_ai"]],"ask":"Ai rời kho lúc 23:00?","options":["Khúc Văn Điền","Kha Văn Trụ"],"right":1,"gives":["d_giamdinh"],"result":"Ông Điền đang ký giao ca trước mặt hai người. Chỉ còn một người, người đã trả tiền đám tang cho Khang."},
+{"id":"k_donco","title":"Sáng mai báo công an","pairs":[["d_tho","d_luong"],["d_tho","t_tru"]],"ask":"Vì sao ông Thọ chết?","options":["Cãi nhau với Khang.","Ông phát hiện hàng cấm do phó kho ký nhận.","Tai nạn trong bão."],"right":1,"result":"Ông viết câu ấy ở dòng cuối. Sáng mai không tới."},
+{"id":"k_anhem","title":"Cậu bé bị nhòe","optional":true,"pairs":[["e_anh","t_hoa"]],"ask":"Ai vẫn tới thăm chiếc hộp?","options":["Bà Hằng.","Người anh của Khang.","Ông Điền."],"right":1,"result":"Khang có một người anh, và người ấy biết gấp ngài giấy. Hồ sơ không ghi tên. Gương mặt trong ảnh cũng không còn."},
+{"id":"k_congthuc","title":"Công thức","after":["k_ao","k_tay","k_cong"],"pairs":[["d_banan","d_loikhai"],["d_banan","d_luatsu"]],"ask":"Muốn một người vô tội bị kết án thì cần những gì?","options":["Một kẻ nói dối thật giỏi.","Những thứ nhỏ, thật cả, xếp cạnh nhau.","Một quan tòa xấu."],"right":1,"result":"Một chiếc áo treo chung. Một bóng lưng. Một khoảng trống. Một chữ ký không được đọc lại. Một câu nói. Một bộ dấu tay không ai xem. Một người nhận ra. Vụ của Khang có đủ bảy."}
+],
+"timeline":{"id":"k_dem","title":"Đêm bão","after":["k_ai"],"wait":"Bạn chưa biết ai còn ở khu kho đêm ấy.",
+"ask":"Mười năm trước, những người này ở đâu?",
+"slots":["22:50","23:00"],"places":["Trong kho","Ngoài sân, áo số 12","Chòi bảo vệ","Phòng chống bão","Kho hồ sơ"],
+"answer":{"hang":["Phòng chống bão","Phòng chống bão"],"tru":["Trong kho","Ngoài sân, áo số 12"],"dien":["Chòi bảo vệ","Chòi bảo vệ"],"hoa":["Kho hồ sơ","Kho hồ sơ"]},
+"needs":["d_ghiam","d_giaoca"],"result":"Người bạn nhìn thấy đêm ấy là Kha Văn Trụ. Bạn đã nhớ đúng mọi thứ, trừ cái tên."},
+"arrest":["C12_K01"],
+"accuse":{"after":["k_tay","k_cong"],"wait":"Bạn chưa chứng minh được Khang vô tội. Làm sao buộc tội người khác?","killer":"tru","fields":[
+{"id":"so7","ask":"Vật chứng số 7 là gì?","options":["Thẻ kho","Thẻ chấm công của Khang","Tấm ảnh hai cậu bé","Chìa khóa móc áo"],"right":1},
+{"id":"giau","ask":"Ai đã lấy nó đi?","options":["Khúc Văn Điền","Mẫn Thị Hòa","Lưu Bích Hằng","Kha Văn Trụ"],"right":2},
+{"id":"ao","ask":"Vì sao bạn tin người ấy là Khang?","options":["Vì thấy mặt","Vì chiếc áo mưa số 12","Vì nghe giọng","Vì có người mách"],"right":1},
+{"id":"dongco","ask":"Vì sao ông Thọ bị giết?","options":["Mâu thuẫn tiền lương","Phát hiện hàng cấm","Trộm két","Bị nhận nhầm"],"right":1}],
+"proofAsk":"Chọn hai chỗ dựa: một thứ gỡ tội cho Khang, một thứ chỉ ra người đeo găng.","proofs":[["e_than","e_vantay","d_suckhoe","k_cong","k_tay"],["d_giamdinh","e_gang"]]},
+"counter":{"img":"C12_P02","text":"Trụ ngả người ra ghế. “Mười năm rồi. Một cái găng cũ thì nói lên được gì?”","ask":"Đặt gì cạnh chiếc găng?","accept":["e_vantay","d_suckhoe"],"wrong":"“Găng công nhân, thằng Khang là công nhân. Tòa cũng nói thế.”","win":"Trụ nhìn đôi tay mình, đủ mười ngón. Ngoài kia mưa vẫn rơi, như đêm ấy.",
+"more":[{"text":"“Được, không phải Khang. Nhưng cả cảng ai chẳng có mười ngón tay?”","ask":"Dập câu cuối cùng bằng gì?","accept":["d_giamdinh"],"wrong":"“Thế thì bắt hết công nhân cảng đi.”"}]},
+"replay":[
+{"time":"22:20","img":"C12_S03","text":"Khang tan ca, đi một mình trong mưa. Bốn mươi phút sau đó không ai làm chứng cho cậu."},
+{"time":"22:45","img":"C12_S02","text":"Ông Thọ gấp cuốn sổ lại. Sau lưng ông, cửa kho kéo sập."},
+{"time":"23:00","img":"C12_E04","text":"Một người vớ chiếc áo mưa gần nhất, bước ra sân. Trên lưng áo là số 12."},
+{"time":"23:00","img":"C12_E06","text":"Cách đó mười bốn phút đường, máy chấm công đóng xuống tấm thẻ của Khang."},
+{"time":"Sau đó","img":"C12_E08","text":"Con dấu đè xuống. Bạn đã ngồi ở hàng ghế thứ hai, và tin là mình đúng."}],
+"outro":["Kha Văn Trụ bị bắt. Trong đơn xin mở lại vụ án, dòng nguyên nhân sai lầm vẫn để trống. Chỉ bạn điền được.","Bà Hằng gọi tới. “Để lại một đêm thôi. Ngày mai tôi sẽ tự nói.”"],
+"choice":{"ask":"Bản báo cáo nằm trên bàn, trong đó có tên bạn.","options":[
+{"text":"Nộp báo cáo, ngay bây giờ","lines":["Bạn ký tên dưới dòng cuối: “Tôi đã nhận nhầm người.” Bà Hòa đóng dấu nhận, rất khẽ."]},
+{"text":"Để lại một đêm","lines":["Bạn cất bản báo cáo vào ngăn kéo. Chỉ một đêm thôi. Bà Hòa không nói gì, chỉ tắt bớt một ngọn đèn."]}]},
+"wrongEnd":["Đơn xin mở lại bị bác. Người bị nêu tên không phải người đã đeo chiếc găng ấy.","Bà Hòa xếp chiếc hộp về chỗ cũ. Khang ở lại trong đó."],
+"misc":{"m_hop":"Bà Hòa cất hộp của Khang, chạm vào chiếc hộp mới bên cạnh. “Trên đội gửi xuống hôm mười chín, dặn để dành chỗ này. Chắc vụ sắp mở.” Trong hộp chỉ có một tờ mục lục kẻ sẵn bảy dòng, chưa ghi gì. Mép giấy có vệt mực quệt.","m_phone":"Đăng nhấc chiếc điện thoại cũ lên nghe thử. Dĩ nhiên không có tiếng gì. Cậu vẫn chào một câu rồi mới gác máy.","m_khoai":"Bà Hòa bẻ đôi củ khoai nướng, đưa Đăng nửa to hơn. Bà bảo người gầy ngồi kho hồ sơ dễ bị bỏ quên."},
+"hints":[
+{"until":["k_thieu"],"say":["Đếm các túi trong hộp.","Đặt hộp vật chứng cạnh trang mục lục."]},
+{"until":["k_ao"],"say":["Đọc lại lời khai của chính bạn, từng câu một.","Đặt lời khai cạnh bảng treo áo mưa."]},
+{"until":["k_hang"],"say":["Bà Hòa còn giữ một thứ.","Đưa số nhảy cóc cho bà Hòa xem, rồi đặt cuống phiếu cạnh bản án."]},
+{"until":["k_the","k_cong"],"say":["Người ta lấy tấm thẻ, nhưng máy chấm công còn một bản khác.","Đặt bản giấy than cạnh mục lục, rồi cạnh sơ đồ cảng."]},
+{"until":["k_tay"],"say":["Đếm ngón tay.","Đặt phiếu dấu tay cạnh chiếc găng."]},
+{"until":["k_ai","k_tru"],"say":["Ai còn ở khu kho sau 22:30?","Đặt sổ lương cạnh chiếc găng, rồi cạnh biên bản giao ca."]},
+{"until":["k_donco"],"say":["Ông Thọ để lại một cuốn sổ riêng.","Đặt nó cạnh sổ lương."]},
+{"until":["k_dem"],"say":["Bà Hằng nói đêm ấy ở phòng chống bão.","Hỏi bà, rồi mở dòng thời gian."]},
+{"until":["k_congthuc"],"say":["Bản án dựa vào những gì?","Đặt bản án cạnh lời khai của bạn."]}],
+"cleared":{"hang":["d_ghiam"],"dien":["d_giaoca"],"hoa":["d_luong"]}
+}
